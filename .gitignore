@@ -1,0 +1,21 @@
+# Spring Boot
+**/target/
+*.class
+*.log
+
+# React
+**/node_modules/
+**/build/
+**/dist/
+
+# Eclipse
+**/.classpath
+**/.project
+**/.settings/
+
+# IntelliJ
+**/.idea/
+
+# Environment files
+**/.env
+**/.env.local
