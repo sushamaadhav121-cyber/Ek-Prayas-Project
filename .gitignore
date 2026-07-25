@@ -19,3 +19,4 @@
 # Environment files
 **/.env
 **/.env.local
+**/src/main/resources/application.properties
